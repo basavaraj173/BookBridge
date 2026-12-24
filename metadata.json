@@ -1,0 +1,6 @@
+{
+  "name": "BookBridge – Digital Public Library & Book Exchange",
+  "description": "Every Book Deserves Another Reader. A community platform for students, schools, and community members to donate, browse, borrow, return, and exchange physical books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
